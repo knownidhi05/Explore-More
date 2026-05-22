@@ -14,17 +14,6 @@ This project focuses on creating a clean, responsive, and user-friendly experien
 * Clean and responsive UI
 * Fast and optimized performance
 
----
-
-## 🛠️ Tech Stack
-
-* React
-* TypeScript
-* Vite
-* Tailwind CSS
-
----
-
 ## 💡 Purpose of the Project
 
 This project was built as part of my frontend development project to demonstrate:
